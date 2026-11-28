@@ -19,7 +19,7 @@
 .partners__label {
   grid-column: 1 / -1;
   margin-bottom: 14px;
-  color: var(--color-green-light);
+  color: var(--color-green-pale);
 }
 
 .partners__title {
