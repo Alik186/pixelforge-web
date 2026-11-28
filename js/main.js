@@ -9,3 +9,4 @@ initMobileMenu();
 initReel();
 initWorksFilter();
 initReviews();
+initGoals();

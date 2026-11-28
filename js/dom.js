@@ -162,3 +162,12 @@ const initReviews = () => {
   window.addEventListener('resize', updateArrows);
   updateArrows();
 };
+
+// Цель в Метрике, когда человек нажимает любую кнопку "Написать в Telegram"
+const initGoals = () => {
+  document.querySelectorAll(SELECTORS.telegramLink).forEach((link) => {
+    link.addEventListener('click', () => {
+      if (typeof window.ym === 'function') window.ym(METRIKA.id, 'reachGoal', METRIKA.telegramGoal);
+    });
+  });
+};

@@ -11,6 +11,7 @@ const SELECTORS = {
   reviewsTrack: '.reviews__track',
   reviewsItem: '.reviews__item',
   reviewsArrow: '.reviews__arrow',
+  telegramLink: 'a[href*="t.me/pixelforge_web"]',
 };
 
 const CLASSES = {
@@ -30,4 +31,10 @@ const REEL = {
   maxStep: 3.2, // дальше этого шага карточки не уходят вглубь
   fadeFrom: 3.4, // с этого шага карточка начинает исчезать
   dragThreshold: 4, // сколько пикселей нужно протянуть, чтобы это считалось перетаскиванием
+};
+
+// Номер счётчика Яндекс.Метрики и цель для кликов по кнопкам Telegram
+const METRIKA = {
+  id: 114746813,
+  telegramGoal: 'telegram',
 };
