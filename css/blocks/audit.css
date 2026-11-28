@@ -1,0 +1,59 @@
+/* Бесплатный разбор сайта */
+
+.audit {
+  margin-top: var(--section-space);
+}
+
+.audit__box {
+  padding: clamp(32px, 4vw, 56px) 0;
+  border-top: 1.5px solid var(--color-ink);
+  border-bottom: 1.5px solid var(--color-ink);
+}
+
+.audit__main {
+  align-self: center;
+}
+
+.audit__title {
+  max-width: 14ch;
+  font-size: var(--fs-h2);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.audit__text {
+  max-width: 38ch;
+  margin-top: 18px;
+  font-size: clamp(16px, 1.3vw, 19px);
+  color: var(--color-text);
+}
+
+.audit__button {
+  margin-top: 40px;
+}
+
+.audit__item {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 15px 0;
+  font-size: 17px;
+  border-top: 1px solid var(--color-line);
+}
+
+.audit__item:last-child {
+  border-bottom: 1px solid var(--color-line);
+}
+
+.audit__num {
+  flex: none;
+  width: 28px;
+  color: var(--color-green);
+}
+
+@media (max-width: 900px) {
+  .audit__button {
+    margin-top: 28px;
+  }
+}

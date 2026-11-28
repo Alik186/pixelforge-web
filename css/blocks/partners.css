@@ -1,0 +1,120 @@
+/* Маркетологам: крупный вопрос, кнопка и четыре пункта плиткой, первый выделен */
+
+.partners {
+  margin-top: var(--section-space);
+  padding: var(--section-space) 0;
+  color: #eef2ee;
+  background-color: var(--color-green);
+}
+
+.partners__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 48px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(238, 242, 238, 0.6);
+}
+
+.partners__label {
+  grid-column: 1 / -1;
+  margin-bottom: 14px;
+  color: var(--color-green-light);
+}
+
+.partners__title {
+  font-size: var(--fs-h2);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+
+.partners__title-muted {
+  display: block;
+  color: #a9c7b6;
+}
+
+.partners__button {
+  flex: none;
+}
+
+.partners__list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: clamp(36px, 4.5vw, 64px);
+}
+
+.partners__item {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(22px, 2.2vw, 30px);
+  border: 1px solid rgba(238, 242, 238, 0.28);
+}
+
+.partners__num {
+  font-size: clamp(36px, 3.4vw, 48px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--color-green-light);
+}
+
+.partners__name {
+  margin-top: 22px;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #fff;
+}
+
+.partners__text {
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #cfdcd4;
+}
+
+.partners__item--main {
+  color: var(--color-ink);
+  background-color: var(--color-paper);
+  border-color: var(--color-paper);
+}
+
+.partners__item--main .partners__num {
+  color: var(--color-green);
+}
+
+.partners__item--main .partners__name {
+  color: var(--color-ink);
+}
+
+.partners__item--main .partners__text {
+  color: var(--color-text);
+}
+
+@media (max-width: 1000px) {
+  .partners__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .partners__top {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+    row-gap: 28px;
+  }
+
+  .partners__label {
+    margin-bottom: -14px;
+  }
+}
+
+@media (max-width: 560px) {
+  .partners__list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}

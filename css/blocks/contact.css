@@ -1,0 +1,75 @@
+/* Контакты: крупный заголовок, слева текст с кнопкой, справа список контактов */
+
+.contact {
+  margin-top: var(--section-space);
+  padding-top: var(--section-space);
+  color: var(--color-paper);
+  background-color: var(--color-ink);
+}
+
+.contact__title {
+  max-width: 12ch;
+  font-size: clamp(44px, 6.2vw, 96px);
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+
+.contact__grid {
+  align-items: center;
+  margin-top: clamp(36px, 4.5vw, 64px);
+}
+
+.contact__text {
+  max-width: 36ch;
+  margin-bottom: 32px;
+  font-size: clamp(16px, 1.3vw, 19px);
+  color: #b9bbb4;
+}
+
+.contact__list {
+  border-top: 1px solid #3a3d37;
+}
+
+.contact__row {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #3a3d37;
+  transition: color 0.2s;
+}
+
+.contact__label {
+  color: #8a8d85;
+}
+
+.contact__value {
+  font-size: clamp(17px, 1.5vw, 20px);
+  font-weight: 500;
+}
+
+.contact__arrow {
+  color: var(--color-green-light);
+  transition: transform 0.2s;
+}
+
+.contact__row:hover {
+  color: var(--color-green-light);
+}
+
+.contact__row:hover .contact__arrow {
+  transform: translate(3px, -3px);
+}
+
+@media (max-width: 900px) {
+  .contact__grid {
+    row-gap: 36px;
+  }
+
+  .contact__row {
+    grid-template-columns: 72px minmax(0, 1fr) auto;
+    gap: 14px;
+  }
+}

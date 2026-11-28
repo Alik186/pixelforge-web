@@ -1,0 +1,95 @@
+/* Как работаю: четыре шага, линия сверху с отметкой у каждого шага */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.steps__item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 28px 0 0;
+  border-top: 2px solid var(--color-ink);
+}
+
+.steps__item::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 0;
+  width: 12px;
+  height: 12px;
+  background-color: var(--color-green);
+}
+
+.steps__num {
+  font-size: clamp(40px, 4vw, 56px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--color-green);
+}
+
+.steps__name {
+  margin-top: 20px;
+  font-size: clamp(19px, 1.6vw, 22px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+.steps__text {
+  margin-top: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+.steps__time {
+  margin-top: auto;
+  padding-top: 20px;
+  color: var(--color-mute);
+}
+
+@media (max-width: 1000px) {
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 40px;
+  }
+}
+
+@media (max-width: 560px) {
+  .steps {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+    margin-left: 6px;
+    border-left: 2px solid var(--color-ink);
+  }
+
+  .steps__item {
+    padding: 0 0 32px 26px;
+    border-top: 0;
+  }
+
+  .steps__item:last-child {
+    padding-bottom: 0;
+  }
+
+  .steps__item::before {
+    top: 6px;
+    left: -7px;
+  }
+
+  .steps__num {
+    font-size: 36px;
+  }
+
+  .steps__name {
+    margin-top: 10px;
+  }
+
+  .steps__time {
+    padding-top: 10px;
+  }
+}

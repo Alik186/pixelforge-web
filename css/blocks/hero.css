@@ -1,0 +1,69 @@
+/* Первый экран */
+
+.hero {
+  padding-top: clamp(40px, 6vw, 80px);
+}
+
+.hero__grid {
+  align-items: stretch;
+}
+
+.hero__text {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 40px;
+}
+
+.hero__title {
+  max-width: 12ch;
+  font-size: var(--fs-h1);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+}
+
+.hero__subtitle {
+  max-width: 40ch;
+  margin-top: 28px;
+  font-size: clamp(16px, 1.25vw, 18px);
+  color: var(--color-text);
+}
+
+.hero__accent {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 26px;
+  margin-top: 34px;
+}
+
+.hero__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 44px;
+  margin-top: auto;
+  padding-top: 48px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.hero__fact-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--color-mute);
+}
+
+@media (max-width: 900px) {
+  .hero__text {
+    padding-bottom: 8px;
+  }
+
+  .hero__facts {
+    padding-top: 28px;
+  }
+}

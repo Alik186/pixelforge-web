@@ -1,0 +1,41 @@
+/* Вопросы и ответы */
+
+.faq {
+  border-top: 1px solid var(--color-line);
+}
+
+.faq__item {
+  border-bottom: 1px solid var(--color-line);
+}
+
+.faq__question {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 0;
+  font-size: clamp(17px, 1.5vw, 20px);
+  font-weight: 500;
+  list-style: none;
+  cursor: pointer;
+}
+
+.faq__question::-webkit-details-marker {
+  display: none;
+}
+
+.faq__question::after {
+  content: "+";
+  font-family: var(--font-mono);
+  color: var(--color-green);
+  transition: transform 0.25s;
+}
+
+.faq__item[open] .faq__question::after {
+  transform: rotate(45deg);
+}
+
+.faq__answer {
+  max-width: 60ch;
+  padding-bottom: 24px;
+  color: var(--color-text);
+}

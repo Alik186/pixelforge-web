@@ -1,0 +1,21 @@
+/* Шрифты лежат в проекте, без внешних ссылок */
+
+@font-face {
+  font-family: "Golos";
+  src: url("../../fonts/GolosText.woff") format("woff");
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("../../fonts/Lora-Italic.woff") format("woff");
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mono";
+  src: url("../../fonts/JetBrainsMono-Regular.woff") format("woff");
+  font-display: swap;
+}

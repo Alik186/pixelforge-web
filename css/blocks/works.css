@@ -1,0 +1,122 @@
+/* Все работы: фильтр по виду сайта и сетка карточек */
+
+.works__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: -24px 0 28px;
+}
+
+.works__filter {
+  padding: 10px 18px;
+  font-size: 15px;
+  border: 1px solid var(--color-line);
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.works__filter:hover {
+  border-color: var(--color-ink);
+}
+
+.works__filter.is-active {
+  color: var(--color-paper);
+  background-color: var(--color-ink);
+  border-color: var(--color-ink);
+}
+
+.works__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px 20px;
+}
+
+.works__item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.works__item[hidden] {
+  display: none;
+}
+
+.works__cover {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 0 0 1px var(--color-line);
+}
+
+.works__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.5s ease;
+}
+
+.works__item--link:hover .works__img {
+  transform: scale(1.03);
+}
+
+.works__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 14px;
+}
+
+.works__kind {
+  color: var(--color-green);
+}
+
+.works__name {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.works__desc {
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+.works__arrow {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  background-color: var(--color-paper);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 1000px) {
+  .works__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .works__filters {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .works__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 14px;
+  }
+
+  .works__name {
+    font-size: 16px;
+  }
+
+  .works__desc {
+    font-size: 14px;
+  }
+}

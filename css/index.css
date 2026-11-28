@@ -1,0 +1,27 @@
+/* Подключение всех стилей */
+
+@import url("base/normalize.css");
+@import url("base/vars.css");
+@import url("base/fonts.css");
+@import url("base/globals.css");
+
+@import url("blocks/button.css");
+@import url("blocks/link.css");
+@import url("blocks/badge.css");
+@import url("blocks/status.css");
+@import url("blocks/header.css");
+@import url("blocks/mobile-menu.css");
+@import url("blocks/section.css");
+@import url("blocks/board.css");
+@import url("blocks/hero.css");
+@import url("blocks/reel.css");
+@import url("blocks/case.css");
+@import url("blocks/works.css");
+@import url("blocks/reviews.css");
+@import url("blocks/audit.css");
+@import url("blocks/partners.css");
+@import url("blocks/steps.css");
+@import url("blocks/prices.css");
+@import url("blocks/faq.css");
+@import url("blocks/contact.css");
+@import url("blocks/footer.css");

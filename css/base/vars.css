@@ -1,0 +1,28 @@
+/* Переменные: цвета, сетка, размеры шрифтов */
+
+:root {
+  --color-ink: #161815;
+  --color-paper: #f6f6f4;
+  --color-panel: #ececea;
+  --color-green: #1f5c45;
+  --color-green-dark: #174835;
+  --color-green-light: #7fbf9e;
+  --color-line: #d5d6d0;
+  --color-mute: #6c6f68;
+  --color-text: #3c3f3a;
+
+  --container: 1320px;
+  --gutter: clamp(18px, 4vw, 48px);
+  --gap: clamp(24px, 4vw, 64px);
+  --section-space: clamp(72px, 9vw, 128px);
+  --header-height: 62px;
+
+  --font-main: "Golos", system-ui, sans-serif;
+  --font-mono: "Mono", monospace;
+  --font-serif: "Lora", serif;
+
+  --fs-body: clamp(16px, 0.9vw + 8px, 17px);
+  --fs-h1: clamp(38px, 4.4vw, 68px);
+  --fs-h2: clamp(30px, 3.2vw, 50px);
+  --fs-h3: clamp(24px, 2.2vw, 32px);
+}

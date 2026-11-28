@@ -1,0 +1,13 @@
+/* Зелёный квадратик с номером пометки */
+
+.badge {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #fff;
+  background-color: var(--color-green);
+}

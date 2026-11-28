@@ -1,0 +1,144 @@
+/* Отзывы с Кворка: карусель с прокруткой и стрелками */
+
+.reviews {
+  --reviews-gap: clamp(16px, 1.6vw, 24px);
+}
+
+.reviews__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px 48px;
+}
+
+.reviews__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px clamp(24px, 3vw, 48px);
+}
+
+.reviews__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reviews__stat-value {
+  font-size: clamp(32px, 3.4vw, 48px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--color-green);
+}
+
+.reviews__stat-label {
+  color: var(--color-mute);
+}
+
+.reviews__track {
+  display: grid;
+  grid-auto-columns: calc((100% - 2 * var(--reviews-gap)) / 3);
+  grid-auto-flow: column;
+  gap: var(--reviews-gap);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.reviews__track::-webkit-scrollbar {
+  display: none;
+}
+
+.reviews__item {
+  display: flex;
+  flex-direction: column;
+  min-height: 300px;
+  padding: clamp(24px, 2.4vw, 36px);
+  background-color: #fff;
+  border: 1px solid var(--color-line);
+  scroll-snap-align: start;
+}
+
+.reviews__stars {
+  font-size: 18px;
+  letter-spacing: 0.12em;
+  color: var(--color-green);
+}
+
+.reviews__text {
+  margin-top: 20px;
+  font-size: clamp(18px, 1.5vw, 21px);
+  line-height: 1.45;
+}
+
+.reviews__author {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: auto;
+  padding-top: 28px;
+}
+
+.reviews__name {
+  font-weight: 600;
+}
+
+.reviews__order {
+  font-size: 15px;
+  color: var(--color-mute);
+}
+
+.reviews__controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.reviews__arrows {
+  display: flex;
+  gap: 10px;
+}
+
+.reviews__arrow {
+  width: 52px;
+  height: 52px;
+  font-size: 20px;
+  color: var(--color-ink);
+  border: 1px solid var(--color-ink);
+  transition: background-color 0.2s, color 0.2s, opacity 0.2s;
+}
+
+.reviews__arrow:hover {
+  color: #fff;
+  background-color: var(--color-ink);
+}
+
+.reviews__arrow:disabled {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+@media (max-width: 1000px) {
+  .reviews__track {
+    grid-auto-columns: calc((100% - var(--reviews-gap)) / 2);
+  }
+}
+
+@media (max-width: 600px) {
+  .reviews__track {
+    grid-auto-columns: 86%;
+  }
+
+  .reviews__item {
+    min-height: 260px;
+  }
+
+  .reviews__arrow {
+    width: 46px;
+    height: 46px;
+  }
+}

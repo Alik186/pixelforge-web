@@ -1,0 +1,394 @@
+/* Скрин сайта с зелёными пометками, как правки дизайнера */
+
+.board {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 680px;
+  padding: 56px 40px 0 216px;
+  background-color: var(--color-panel);
+}
+
+.board__caption {
+  position: absolute;
+  top: 20px;
+  left: 216px;
+  right: 40px;
+  display: flex;
+  gap: 18px;
+  overflow: hidden;
+  white-space: nowrap;
+  color: var(--color-mute);
+}
+
+.board__caption-link {
+  color: var(--color-ink);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.board__frame {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-x: visible;
+  overflow-y: clip;
+  background-color: #fff;
+  box-shadow: 0 0 0 1px var(--color-line);
+}
+
+.board__shot {
+  position: relative;
+}
+
+.board__img {
+  width: 100%;
+}
+
+.board__mark {
+  position: absolute;
+  outline: 1.5px solid var(--color-green);
+  outline-offset: 3px;
+}
+
+.board__note {
+  position: absolute;
+  left: -196px;
+  display: flex;
+  gap: 10px;
+  width: 166px;
+  font-size: 13.5px;
+  line-height: 1.38;
+}
+
+.board__line {
+  position: absolute;
+  left: -26px;
+  height: 1px;
+  background-color: var(--color-green);
+}
+
+.board__list {
+  display: none;
+}
+
+.board__list-item {
+  display: flex;
+  gap: 10px;
+  padding: 6px 0;
+  font-size: 14.5px;
+  line-height: 1.4;
+}
+
+/* Пометки появляются, когда скрин попал в экран */
+
+.js .board__mark,
+.js .board__line {
+  opacity: 0;
+  transition: opacity 0.5s ease 0.1s;
+}
+
+.js .board__note {
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.board.is-in .board__mark,
+.board.is-in .board__line,
+.board.is-in .board__note {
+  opacity: 1;
+  transform: none;
+}
+
+/* Скрин в первом экране */
+
+.board--hero {
+  height: min(720px, calc(100vh - var(--header-height) - 80px));
+  min-height: 560px;
+}
+
+/* Скрин в кейсе тянется по высоте левой колонки */
+
+.board--case {
+  height: auto;
+  min-height: 640px;
+}
+
+@media (max-width: 1200px) {
+  .board,
+  .board--hero {
+    height: auto;
+    min-height: 0;
+    padding: 52px 24px 0;
+  }
+
+  .board__caption {
+    top: 18px;
+    left: 24px;
+    right: 24px;
+  }
+
+  .board__frame {
+    min-height: 440px;
+  }
+
+  .board__note,
+  .board__line {
+    display: none;
+  }
+
+  .board__mark::before {
+    content: attr(data-n);
+    position: absolute;
+    top: -13px;
+    left: -13px;
+    display: grid;
+    place-items: center;
+    width: 20px;
+    height: 20px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: #fff;
+    background-color: var(--color-green);
+  }
+
+  .board__list {
+    display: block;
+    padding: 16px 0 20px;
+  }
+
+  .board--case {
+    min-height: 640px;
+  }
+}
+
+@media (max-width: 900px) {
+  .board--case {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .board,
+  .board--hero {
+    padding: 46px 14px 0;
+  }
+
+  .board__caption {
+    top: 16px;
+    left: 14px;
+    right: 14px;
+  }
+
+  .board__frame {
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 400px) {
+  .board__caption-extra {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .board__mark,
+  .js .board__line,
+  .js .board__note {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Координаты пометок, в процентах от размера скрина */
+
+.board--hero .board__mark--1 {
+  left: 78%;
+  top: 0.5%;
+  width: 8.6%;
+  height: 0.9%;
+}
+
+.board--hero .board__note--1 {
+  top: 0.3%;
+}
+
+.board--hero .board__line--1 {
+  top: calc(0.3% + 11px);
+  width: calc(26px + 78% - 4px);
+}
+
+.board--hero .board__mark--2 {
+  left: 4.4%;
+  top: 3.4%;
+  width: 51%;
+  height: 13.2%;
+}
+
+.board--hero .board__note--2 {
+  top: 6.4%;
+}
+
+.board--hero .board__line--2 {
+  top: calc(6.4% + 11px);
+  width: calc(26px + 4.4% - 4px);
+}
+
+.board--hero .board__mark--3 {
+  left: 3%;
+  top: 21.7%;
+  width: 94%;
+  height: 2.5%;
+}
+
+.board--hero .board__note--3 {
+  top: 21.6%;
+}
+
+.board--hero .board__line--3 {
+  top: calc(21.6% + 11px);
+  width: calc(26px + 3% - 4px);
+}
+
+.board--school .board__mark--1 {
+  left: 6.1%;
+  top: 6.8%;
+  width: 42.8%;
+  height: 4.7%;
+}
+
+.board--school .board__note--1 {
+  top: 6.6%;
+}
+
+.board--school .board__line--1 {
+  top: calc(6.6% + 11px);
+  width: calc(26px + 6.1% - 4px);
+}
+
+.board--school .board__mark--2 {
+  left: 6.7%;
+  top: 21.1%;
+  width: 86.7%;
+  height: 9.1%;
+}
+
+.board--school .board__note--2 {
+  top: 22.8%;
+}
+
+.board--school .board__line--2 {
+  top: calc(22.8% + 11px);
+  width: calc(26px + 6.7% - 4px);
+}
+
+.board--school .board__mark--3 {
+  left: 0.6%;
+  top: 36.8%;
+  width: 98.8%;
+  height: 9.8%;
+}
+
+.board--school .board__note--3 {
+  top: 40%;
+}
+
+.board--school .board__line--3 {
+  top: calc(40% + 11px);
+  width: calc(26px + 0.6% - 4px);
+}
+
+.board--heritage .board__mark--1 {
+  left: 9.4%;
+  top: 15.4%;
+  width: 19.8%;
+  height: 1.4%;
+}
+
+.board--heritage .board__note--1 {
+  top: 15.1%;
+}
+
+.board--heritage .board__line--1 {
+  top: calc(15.1% + 11px);
+  width: calc(26px + 9.4% - 4px);
+}
+
+.board--heritage .board__mark--2 {
+  left: 8.6%;
+  top: 20.5%;
+  width: 82.6%;
+  height: 2.5%;
+}
+
+.board--heritage .board__note--2 {
+  top: 20.8%;
+}
+
+.board--heritage .board__line--2 {
+  top: calc(20.8% + 11px);
+  width: calc(26px + 8.6% - 4px);
+}
+
+.board--heritage .board__mark--3 {
+  left: 9.4%;
+  top: 33.9%;
+  width: 81%;
+  height: 6%;
+}
+
+.board--heritage .board__note--3 {
+  top: 35.5%;
+}
+
+.board--heritage .board__line--3 {
+  top: calc(35.5% + 11px);
+  width: calc(26px + 9.4% - 4px);
+}
+
+.board--drive .board__mark--1 {
+  left: 37.6%;
+  top: 10%;
+  width: 24.8%;
+  height: 1.4%;
+}
+
+.board--drive .board__note--1 {
+  top: 9.7%;
+}
+
+.board--drive .board__line--1 {
+  top: calc(9.7% + 11px);
+  width: calc(26px + 37.6% - 4px);
+}
+
+.board--drive .board__mark--2 {
+  left: 93.6%;
+  top: 17.1%;
+  width: 4.4%;
+  height: 1.5%;
+}
+
+.board--drive .board__note--2 {
+  top: 16.8%;
+}
+
+.board--drive .board__line--2 {
+  top: calc(16.8% + 11px);
+  width: calc(26px + 93.6% - 4px);
+}
+
+.board--drive .board__mark--3 {
+  left: 6.7%;
+  top: 29.1%;
+  width: 86.6%;
+  height: 14.4%;
+}
+
+.board--drive .board__note--3 {
+  top: 30%;
+}
+
+.board--drive .board__line--3 {
+  top: calc(30% + 11px);
+  width: calc(26px + 6.7% - 4px);
+}

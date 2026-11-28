@@ -1,0 +1,75 @@
+/* Цены */
+
+.prices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.prices__item {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(24px, 2.6vw, 36px);
+  background-color: #fff;
+  box-shadow: 0 0 0 1px var(--color-line);
+}
+
+.prices__name {
+  font-size: clamp(22px, 2vw, 28px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.prices__text {
+  max-width: 36ch;
+  margin-top: 10px;
+  font-size: 16px;
+  color: var(--color-text);
+}
+
+.prices__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: auto;
+  padding-top: 28px;
+}
+
+.prices__sum {
+  font-size: clamp(24px, 2.2vw, 30px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.prices__term {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--color-mute);
+}
+
+.prices__item--main {
+  color: var(--color-paper);
+  background-color: var(--color-ink);
+  box-shadow: none;
+}
+
+.prices__item--main .prices__text {
+  color: #b9bbb4;
+}
+
+.prices__item--main .prices__term {
+  color: #9a9d95;
+}
+
+@media (max-width: 700px) {
+  .prices {
+    grid-template-columns: 1fr;
+  }
+}
