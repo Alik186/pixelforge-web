@@ -1,0 +1,17 @@
+/* Первый экран: ноутбук и телефоны с работами */
+
+.hero-stage{position: relative;align-self: start;width: 100%;aspect-ratio: 720 / 740}
+.hero-stage__laptop{position: absolute;left: 5.6%;top: 5.4%;width: 88.9%;height: 56.8%;padding: 1.4% 1.4% 0;overflow: hidden;background-color: #1b1d1a;border-radius: 14px 14px 0 0;box-shadow: 0 30px 60px rgba(22,24,21,0.18)}
+.hero-stage__img{display: block;width: 100%;height: 100%;object-fit: cover;object-position: top}
+.hero-stage__base{position: absolute;left: 0;top: 62.2%;width: 100%;height: 2.4%;background-color: #c9cac4;border-radius: 0 0 18px 18px}
+.hero-stage__phone{position: absolute;width: 27.8%;height: 56.8%;padding: 1.1%;overflow: hidden;background-color: var(--color-ink);border-radius: clamp(16px,2.6vw,30px);box-shadow: 0 24px 50px rgba(22,24,21,0.25)}
+.hero-stage__phone .hero-stage__img{border-radius: clamp(10px,1.8vw,22px)}
+.hero-stage__phone--1{left: 45.8%;top: 40.5%;transform: rotate(-4deg)}
+.hero-stage__phone--2{left: 72.2%;top: 33.8%;transform: rotate(6deg)}
+.hero-stage__chip{position: absolute;padding: 0.8em 1.1em;font-size: clamp(12px,1.05vw,15px);line-height: 1.3;background-color: #fff;box-shadow: 0 10px 30px rgba(22,24,21,0.12)}
+.hero-stage__chip b{display: block;font-size: 1.6em;font-weight: 600;letter-spacing: -0.02em;color: var(--color-green)}
+.hero-stage__chip--1{right: 0;top: 0}
+.hero-stage__chip--2{left: -1.4%;top: 70.3%}
+@media (max-width: 900px){.hero-stage{margin-top: 12px}
+.hero-stage__chip--2{left: 0}
+}
