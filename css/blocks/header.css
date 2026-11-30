@@ -17,7 +17,13 @@
 }
 
 .header__logo {
+  display: block;
   font-weight: 600;
+}
+
+.header__logo-img {
+  width: auto;
+  height: 22px;
 }
 
 .header__nav {
