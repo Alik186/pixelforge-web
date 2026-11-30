@@ -49,6 +49,7 @@
 .audit__num {
   flex: none;
   width: 28px;
+  font-weight: 600;
   color: var(--color-green);
 }
 

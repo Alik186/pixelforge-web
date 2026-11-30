@@ -29,16 +29,12 @@ body {
   column-gap: var(--gap);
 }
 
-.mono {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.04em;
+.meta {
+  font-size: 15px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
 }
 
-.caps {
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-}
 
 .js .reveal {
   opacity: 0;

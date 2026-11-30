@@ -6,20 +6,12 @@
 
 .section__head {
   margin-bottom: clamp(32px, 4.5vw, 64px);
-  padding-top: 22px;
-  border-top: 1px solid var(--color-ink);
-}
-
-.section__label {
-  display: block;
-  margin-bottom: 14px;
-  color: var(--color-mute);
 }
 
 .section__title {
   max-width: 18ch;
-  font-size: var(--fs-h2);
+  font-size: clamp(40px, 5vw, 80px);
   font-weight: 600;
-  line-height: 1.05;
-  letter-spacing: -0.03em;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
 }

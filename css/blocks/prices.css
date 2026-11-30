@@ -48,9 +48,8 @@
   display: block;
   margin-top: 6px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 400;
-  letter-spacing: 0.04em;
   color: var(--color-mute);
 }
 

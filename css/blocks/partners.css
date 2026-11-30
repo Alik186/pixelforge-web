@@ -16,11 +16,6 @@
   border-top: 1px solid rgba(238, 242, 238, 0.6);
 }
 
-.partners__label {
-  grid-column: 1 / -1;
-  margin-bottom: 14px;
-  color: var(--color-green-pale);
-}
 
 .partners__title {
   font-size: var(--fs-h2);
@@ -107,9 +102,6 @@
     row-gap: 28px;
   }
 
-  .partners__label {
-    margin-bottom: -14px;
-  }
 }
 
 @media (max-width: 560px) {

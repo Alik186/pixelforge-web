@@ -28,7 +28,13 @@
 }
 
 .case__count {
-  color: var(--color-mute);
+  display: block;
+  margin-bottom: -0.27em;
+  font-size: clamp(96px, 10vw, 140px);
+  font-weight: 600;
+  line-height: 0.8;
+  letter-spacing: -0.06em;
+  color: #dddfd8;
 }
 
 .case__name {
@@ -54,8 +60,9 @@
 }
 
 .case__term {
-  padding-top: 3px;
-  color: var(--color-mute);
+  padding-top: 1px;
+  font-weight: 600;
+  color: var(--color-ink);
 }
 
 .case__bottom {

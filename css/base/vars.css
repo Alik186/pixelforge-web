@@ -19,7 +19,7 @@
   --header-height: 62px;
 
   --font-main: "Golos", system-ui, sans-serif;
-  --font-mono: "Mono", monospace;
+  --font-mono: var(--font-main);
   --font-serif: "Lora", serif;
 
   --fs-body: clamp(16px, 0.9vw + 8px, 17px);
